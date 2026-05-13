@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">mobile app</string>
+
+    <!-- අලුතින් එක් කළ ඒවා (Error එක නිවැරදි කිරීමට) -->
+    <string name="profile_icon">Profile Icon</string>
+    <string name="settings">Settings</string>
+    <string name="app_logo">App Logo</string>
+
+    <!-- දැනට තිබෙන අනෙකුත් දේවල් -->
+    <string name="sign_up">Sign-up</string>
+    <string name="username_email">username/email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="email">Email</string>
+    <string name="do_have_an_account_login">Do have an account? Login</string>
+</resources>
